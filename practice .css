@@ -1,0 +1,510 @@
+body, html {
+    height: 100%;      
+    width: 100%;     
+    background-color: #000;   
+}
+
+* {
+    margin: 0;          
+    padding: 0;        
+    box-sizing: border-box; 
+}
+
+.wrapper{
+    
+    
+    height: calc(100% - 30px);
+    width: 100%;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 35% 20% 20% 1fr;
+    grid-template-areas: 
+    "left-top l-top r-top right-top "
+    "left-top l-center l-center right-top"
+    "left-center l-center l-center right-bottom  "
+    "left-bottom left-bottom r-bottom right-bottom";
+     
+   
+    padding: 15px; 
+}
+.wrapper > div {
+    border-radius: 10px;    
+    border: 1px solid #000;
+}
+.left-top{
+    background-color: aqua;
+    border: 2px solid black;
+   grid-area: left-top;
+   position: relative;
+       height:100%;
+          overflow: hidden;
+    width: 100%;
+    color: white;
+}
+
+.left-image{
+    position: relative;
+       height:100%;
+    width: 100%;
+}
+
+.left-image img{
+      position: absolute;
+       height:100%;
+    width: 100%;
+       object-fit: cover;
+    object-position: top;
+    left: 0;
+    top: 0;
+ z-index: 1; 
+}
+
+.left-image i {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    z-index: 2; /* Keeps icon above the image */
+    color: white;
+}
+
+.lefttext{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    width: 100%;
+     z-index: 2; 
+
+}
+
+
+
+
+.left-center{
+    background-color: beige;
+    grid-area: left-center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+      height: 100%;
+    width: 100%;
+    text-transform: uppercase;
+    
+    
+}
+#your div {
+    display: flex;
+    gap: 5px;           
+    white-space: nowrap; 
+}
+
+#your div p {
+    
+    display: inline-block; 
+}
+.limit{
+    margin-top: 10px;
+}
+#your{
+    display: flex;
+      justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+     white-space: nowrap;
+     margin-left: 5px;
+     margin-right: 5px;
+}
+
+#your img{
+     height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+#your img p{
+    margin-left: 5px;
+     margin-right: 5px;
+}
+.limit p{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+.left-bottom {
+    background-color: #F3B3B2; 
+    height: 100%;
+    grid-area: left-bottom;
+    display: flex;
+    overflow: hidden;
+    padding: 20px; 
+    border-radius: 
+    gap: 20px; 
+}
+
+
+.card-text {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    text-align: left; 
+}
+
+.best p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111; 
+    line-height: 1.2;
+    text-transform: uppercase; 
+}
+
+.card-text2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    margin-top: 15px;
+}
+
+.expert-count .number {
+    font-size: 36px;
+    font-weight: 900;
+    color: #111;
+    line-height: 1;
+}
+
+.expert-count .subtitle {
+    font-size: 10px;
+    font-weight: bold;
+    color: #444;
+}
+
+.licon {
+    display: flex;
+    align-items: center;
+}
+
+.licon img {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #F3B3B2; 
+    margin-left: -15px; 
+}
+
+.licon img:first-child {
+    margin-left: 0; 
+}
+
+
+.card {
+    flex: 1;
+    height: 100%;
+    width: 100%;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px; 
+}
+
+
+.l-top{
+    background-color: red;
+    grid-area: l-top;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.sig{
+    align-self: flex-start;
+}
+.app{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.googleplay{
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.l-top i{
+    font-size: 50px;
+}
+
+.l-center{
+    background-color: lightgray;
+    grid-area: l-center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.fit{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+.kit{
+    display: flex;
+       justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.fit img{
+    border-radius: 50%;
+}
+h1{
+    font-size: 80px;
+}
+
+
+.r-top {
+    background-color: yellow;
+    grid-area: r-top;
+    position: relative;
+    width: 100%;
+ 
+    padding: 25px; 
+    box-sizing: border-box;
+}
+
+.bp {
+    height: 100%;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 30px; 
+}
+
+.bp div h1 {
+    font-family: 'Suisse BP Intl', sans-serif;
+    font-size: 36px;
+    margin: 5px 0 0 0;
+    text-transform: lowercase;
+}
+
+
+.bp div h4 {
+    font-family: 'Suisse Intl', sans-serif;
+    font-size: 24px;
+    font-weight: normal;
+    margin: 5px 0 0 0;
+}
+
+
+.bp div p {
+    font-size: 12px;
+    color: #555;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.font-section p.body-text {
+    margin-top: 15px; 
+}
+
+
+.r-bottom{
+    background-color: teal;
+    grid-area: r-bottom;
+}
+
+
+.right-top{
+    background-color: steelblue;
+    grid-area: right-top;
+    position: relative;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10px;
+   
+
+}
+
+.ness{
+    align-self: flex-start;
+    width: 100%;
+}
+.tome{
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+.own{
+    font-size: 36px;
+    font-weight: 700;
+
+}
+
+.footer-block {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.15); 
+    border-radius: 12px;                         
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.brock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 15px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+}
+
+.last {
+    width: 100%;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    padding: 15px;
+    text-align: left;
+}
+
+css.brock p {
+    font-size: 14px;
+
+    line-height: 1.5; 
+    color: white;
+}
+
+
+
+.right-bottom{
+    background-color:crimson;
+    grid-area: right-bottom;
+    padding: 20px;
+    overflow: hidden;
+
+}
+.flex-fit{
+    display: flex;
+    justify-content: space-between;
+}
+.flex-fitr{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 10px;
+}
+.flex-fit img{
+      height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.flex-fitr p{
+    font-size: 18px;
+    margin-top: 8%;
+}
+
+.mobile {
+    position: relative;
+    width: 100%;
+    height: 100%; /* Ya fir fixed height jaise: 250px; */
+    overflow: hidden;
+}
+.unlock, i{
+    color: black;
+    font-size: 25px;
+    font-weight: 400;
+    
+}
+
+.unlock p{
+     white-space: nowrap;
+}
+
+.mobile img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    position: relative;
+    z-index: 1; /* Sabse neeche */
+    
+}
+
+
+.moble-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2; /* Image ke upar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    position: absolute;
+   /* Neeche se gap */
+    left: 25%;
+    bottom: 10%;
+    border-radius: 25px;
+    transform: translateX(-50%); 
+    z-index: 2;
+    padding: 15px;
+    background-color: yellow;
+    color: black;
+}
+
+
+.flex-fitl{
+     margin-top: 10px;
+     font-size: 18px;
+}
+
+
+
+
+.r-bottom img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.kit img{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+}
